@@ -31,12 +31,9 @@
       --radius-md: 12px;
       --radius-lg: 20px;
       --font-bengali: 'Noto Sans Bengali', 'Hind Siliguri', 'SolaimanLipi', 'Segoe UI', sans-serif;
-      --font-english: 'Georgia', 'Times New Roman', serif;
     }
 
-    html {
-      scroll-behavior: smooth;
-    }
+    html { scroll-behavior: smooth; }
 
     body {
       font-family: var(--font-bengali);
@@ -47,15 +44,8 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    img, svg {
-      max-width: 100%;
-      display: block;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+    img, svg { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
 
     .container {
       width: 100%;
@@ -64,13 +54,8 @@
       padding: 0 24px;
     }
 
-    .section-padding {
-      padding: 80px 0;
-    }
-
-    .section-padding-sm {
-      padding: 60px 0;
-    }
+    .section-padding { padding: 80px 0; }
+    .section-padding-sm { padding: 60px 0; }
 
     .section-title {
       font-size: 2rem;
@@ -136,10 +121,7 @@
       transform: translateY(-2px);
     }
 
-    .btn-block {
-      display: block;
-      width: 100%;
-    }
+    .btn-block { display: block; width: 100%; }
 
     /* ========== HEADER ========== */
     .header {
@@ -190,20 +172,10 @@
       color: var(--text-dark);
     }
 
-    .header-nav a:hover {
-      color: var(--gold);
-    }
+    .header-nav a:hover { color: var(--gold); }
 
-    .header-cta {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .header-cta .btn {
-      padding: 10px 24px;
-      font-size: 0.9rem;
-    }
+    .header-cta { display: flex; align-items: center; gap: 12px; }
+    .header-cta .btn { padding: 10px 24px; font-size: 0.9rem; }
 
     .mobile-toggle {
       display: none;
@@ -287,11 +259,9 @@
       font-weight: 500;
     }
 
-    .trust-icon {
-      font-size: 1.2rem;
-    }
+    .trust-icon { font-size: 1.2rem; }
 
-    /* Hero Visual */
+    /* Hero Visual with Image */
     .hero-visual {
       display: flex;
       justify-content: center;
@@ -302,8 +272,8 @@
     .hero-visual::before {
       content: '';
       position: absolute;
-      width: 420px;
-      height: 420px;
+      width: 460px;
+      height: 460px;
       background: radial-gradient(circle, rgba(184, 134, 11, 0.08) 0%, transparent 70%);
       border-radius: 50%;
       top: 50%;
@@ -311,18 +281,46 @@
       transform: translate(-50%, -50%);
     }
 
-    .hero-product-svg {
+    .hero-product-img {
       width: 100%;
-      max-width: 420px;
+      max-width: 460px;
+      border-radius: var(--radius-lg);
+      box-shadow: 0 24px 48px rgba(30, 59, 47, 0.18);
+      border: 4px solid #fff;
       position: relative;
       z-index: 1;
-      filter: drop-shadow(0 20px 40px rgba(30, 59, 47, 0.15));
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      object-fit: cover;
+      aspect-ratio: 1 / 1;
     }
 
-    /* ========== BENEFITS ========== */
-    .benefits-section {
-      background: var(--warm-white);
+    .hero-product-img:hover {
+      transform: scale(1.02);
+      box-shadow: 0 28px 56px rgba(30, 59, 47, 0.25);
     }
+
+    .hero-img-badge {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      padding: 8px 18px;
+      border-radius: 50px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--deep-green);
+      box-shadow: var(--shadow-sm);
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-img-badge span { color: var(--gold); font-size: 1rem; }
+
+    /* ========== BENEFITS ========== */
+    .benefits-section { background: var(--warm-white); }
 
     .benefits-grid {
       display: grid;
@@ -359,9 +357,7 @@
       border-color: transparent;
     }
 
-    .benefit-card:hover::before {
-      transform: scaleX(1);
-    }
+    .benefit-card:hover::before { transform: scaleX(1); }
 
     .benefit-icon {
       width: 52px;
@@ -388,19 +384,19 @@
       line-height: 1.65;
     }
 
-    /* ========== PURITY ========== */
+    /* ========== PURITY (with macro background) ========== */
     .purity-section {
-      background: var(--deep-green);
+      background-image:
+        linear-gradient(rgba(30, 59, 47, 0.88), rgba(30, 59, 47, 0.88)),
+        url('https://static.vecteezy.com/system/resources/previews/080/960/812/large_2x/macro-view-of-a-dense-scattering-of-tiny-black-cumin-seeds-their-irregular-oblong-shapes-and-dark-color-creating-a-rich-textured-background-for-culinary-spice-or-health-related-concepts-free-photo.jpeg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
       color: #fff;
     }
 
-    .purity-section .section-title {
-      color: #fff;
-    }
-
-    .purity-section .section-subtitle {
-      color: rgba(255, 255, 255, 0.7);
-    }
+    .purity-section .section-title { color: #fff; }
+    .purity-section .section-subtitle { color: rgba(255, 255, 255, 0.7); }
 
     .purity-grid {
       display: grid;
@@ -411,15 +407,17 @@
     .purity-item {
       display: flex;
       gap: 18px;
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.1);
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
       border-radius: var(--radius-md);
       padding: 28px;
-      transition: background 0.3s ease;
+      transition: background 0.3s ease, transform 0.3s ease;
+      backdrop-filter: blur(4px);
     }
 
     .purity-item:hover {
-      background: rgba(255, 255, 255, 0.1);
+      background: rgba(255, 255, 255, 0.15);
+      transform: translateY(-3px);
     }
 
     .purity-number {
@@ -445,14 +443,12 @@
 
     .purity-item p {
       font-size: 0.9rem;
-      color: rgba(255, 255, 255, 0.75);
+      color: rgba(255, 255, 255, 0.8);
       line-height: 1.65;
     }
 
     /* ========== QUALITY ASSURANCE ========== */
-    .quality-section {
-      background: var(--cream);
-    }
+    .quality-section { background: var(--cream); }
 
     .quality-badges {
       display: grid;
@@ -474,10 +470,7 @@
       box-shadow: var(--shadow-sm);
     }
 
-    .quality-badge .icon {
-      font-size: 2rem;
-      margin-bottom: 12px;
-    }
+    .quality-badge .icon { font-size: 2rem; margin-bottom: 12px; }
 
     .quality-badge h4 {
       font-size: 0.95rem;
@@ -486,15 +479,10 @@
       margin-bottom: 4px;
     }
 
-    .quality-badge p {
-      font-size: 0.8rem;
-      color: var(--text-muted);
-    }
+    .quality-badge p { font-size: 0.8rem; color: var(--text-muted); }
 
     /* ========== PRICING ========== */
-    .pricing-section {
-      background: var(--warm-white);
-    }
+    .pricing-section { background: var(--warm-white); }
 
     .pricing-grid {
       display: grid;
@@ -559,10 +547,7 @@
       margin-bottom: 4px;
     }
 
-    .pricing-card .price small {
-      font-size: 1rem;
-      font-weight: 500;
-    }
+    .pricing-card .price small { font-size: 1rem; font-weight: 500; }
 
     .pricing-card .price-note {
       font-size: 0.8rem;
@@ -594,9 +579,7 @@
     }
 
     /* ========== REVIEWS ========== */
-    .reviews-section {
-      background: var(--light-green);
-    }
+    .reviews-section { background: var(--light-green); }
 
     .reviews-grid {
       display: grid;
@@ -612,9 +595,7 @@
       transition: transform 0.3s ease;
     }
 
-    .review-card:hover {
-      transform: translateY(-4px);
-    }
+    .review-card:hover { transform: translateY(-4px); }
 
     .review-stars {
       color: var(--gold);
@@ -631,11 +612,7 @@
       font-style: italic;
     }
 
-    .review-author {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
+    .review-author { display: flex; align-items: center; gap: 12px; }
 
     .review-avatar {
       width: 40px;
@@ -656,24 +633,13 @@
       color: var(--deep-green);
     }
 
-    .review-author span {
-      font-size: 0.78rem;
-      color: var(--text-muted);
-    }
+    .review-author span { font-size: 0.78rem; color: var(--text-muted); }
 
     /* ========== FAQ ========== */
-    .faq-section {
-      background: var(--warm-white);
-    }
+    .faq-section { background: var(--warm-white); }
 
-    .faq-list {
-      max-width: 800px;
-      margin: 0 auto;
-    }
-
-    .faq-item {
-      border-bottom: 1px solid var(--border-light);
-    }
+    .faq-list { max-width: 800px; margin: 0 auto; }
+    .faq-item { border-bottom: 1px solid var(--border-light); }
 
     .faq-question {
       width: 100%;
@@ -693,9 +659,7 @@
       transition: color 0.2s;
     }
 
-    .faq-question:hover {
-      color: var(--gold);
-    }
+    .faq-question:hover { color: var(--gold); }
 
     .faq-icon {
       font-size: 1.3rem;
@@ -705,9 +669,7 @@
       flex-shrink: 0;
     }
 
-    .faq-item.active .faq-icon {
-      transform: rotate(45deg);
-    }
+    .faq-item.active .faq-icon { transform: rotate(45deg); }
 
     .faq-answer {
       max-height: 0;
@@ -727,9 +689,7 @@
     }
 
     /* ========== ORDER FORM ========== */
-    .order-section {
-      background: var(--cream);
-    }
+    .order-section { background: var(--cream); }
 
     .order-wrapper {
       display: grid;
@@ -755,9 +715,7 @@
       line-height: 1.7;
     }
 
-    .order-perks {
-      list-style: none;
-    }
+    .order-perks { list-style: none; }
 
     .order-perks li {
       display: flex;
@@ -780,6 +738,44 @@
       flex-shrink: 0;
     }
 
+    .order-product-shot {
+      margin-top: 24px;
+      background: #fff;
+      border-radius: var(--radius-md);
+      padding: 16px;
+      border: 1px solid var(--border-light);
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .order-product-shot img {
+      width: 80px;
+      height: 80px;
+      border-radius: var(--radius-sm);
+      object-fit: cover;
+      border: 1px solid var(--border-light);
+    }
+
+    .order-product-shot .shot-text {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .order-product-shot .shot-text strong {
+      color: var(--deep-green);
+      display: block;
+      font-size: 0.9rem;
+    }
+
+    .order-product-shot .shot-text a {
+      color: var(--gold);
+      font-weight: 600;
+      font-size: 0.8rem;
+    }
+
     .order-form {
       background: #fff;
       border-radius: var(--radius-lg);
@@ -788,9 +784,7 @@
       border: 1px solid var(--border-light);
     }
 
-    .form-group {
-      margin-bottom: 22px;
-    }
+    .form-group { margin-bottom: 22px; }
 
     .form-group label {
       display: block;
@@ -822,10 +816,7 @@
       box-shadow: 0 0 0 3px rgba(184, 134, 11, 0.12);
     }
 
-    .form-group textarea {
-      resize: vertical;
-      min-height: 80px;
-    }
+    .form-group textarea { resize: vertical; min-height: 80px; }
 
     .form-row {
       display: grid;
@@ -853,9 +844,7 @@
       border-color: #c0392b;
     }
 
-    .form-group.has-error .error-msg {
-      display: block;
-    }
+    .form-group.has-error .error-msg { display: block; }
 
     /* Success Modal */
     .modal-overlay {
@@ -869,9 +858,7 @@
       padding: 24px;
     }
 
-    .modal-overlay.active {
-      display: flex;
-    }
+    .modal-overlay.active { display: flex; }
 
     .modal-box {
       background: #fff;
@@ -925,9 +912,7 @@
       line-height: 1.8;
     }
 
-    .modal-summary strong {
-      color: var(--deep-green);
-    }
+    .modal-summary strong { color: var(--deep-green); }
 
     /* ========== FOOTER ========== */
     .footer {
@@ -943,10 +928,7 @@
       margin-bottom: 40px;
     }
 
-    .footer-brand .logo {
-      color: #fff;
-      margin-bottom: 14px;
-    }
+    .footer-brand .logo { color: #fff; margin-bottom: 14px; }
 
     .footer-brand p {
       font-size: 0.88rem;
@@ -961,18 +943,9 @@
       margin-bottom: 16px;
     }
 
-    .footer ul {
-      list-style: none;
-    }
-
-    .footer ul li {
-      font-size: 0.88rem;
-      padding: 5px 0;
-    }
-
-    .footer ul li a:hover {
-      color: var(--gold-light);
-    }
+    .footer ul { list-style: none; }
+    .footer ul li { font-size: 0.88rem; padding: 5px 0; }
+    .footer ul li a:hover { color: var(--gold-light); }
 
     .footer-bottom {
       border-top: 1px solid rgba(255, 255, 255, 0.1);
@@ -984,11 +957,7 @@
 
     /* ========== RESPONSIVE ========== */
     @media (max-width: 1024px) {
-      .hero-inner {
-        grid-template-columns: 1fr;
-        gap: 40px;
-        text-align: center;
-      }
+      .hero-inner { grid-template-columns: 1fr; gap: 40px; text-align: center; }
       .hero p { margin-left: auto; margin-right: auto; }
       .hero-actions { justify-content: center; }
       .hero-trust { justify-content: center; }
@@ -999,6 +968,7 @@
       .reviews-grid { grid-template-columns: repeat(2, 1fr); }
       .order-wrapper { grid-template-columns: 1fr; gap: 40px; }
       .footer-grid { grid-template-columns: 1fr 1fr; }
+      .purity-section { background-attachment: scroll; }
     }
 
     @media (max-width: 768px) {
@@ -1017,6 +987,8 @@
       .form-row { grid-template-columns: 1fr; }
       .order-form { padding: 28px 24px; }
       .section-padding { padding: 56px 0; }
+      .hero-product-img { max-width: 340px; }
+      .hero-img-badge { bottom: 10px; left: 10px; font-size: 0.7rem; padding: 6px 12px; }
     }
 
     @media (max-width: 480px) {
@@ -1037,9 +1009,7 @@
       padding: 16px 24px;
     }
 
-    .mobile-nav.active {
-      display: block;
-    }
+    .mobile-nav.active { display: block; }
 
     .mobile-nav a {
       display: block;
@@ -1049,9 +1019,7 @@
       border-bottom: 1px solid var(--border-light);
     }
 
-    .mobile-nav a:last-child {
-      border-bottom: none;
-    }
+    .mobile-nav a:last-child { border-bottom: none; }
   </style>
 </head>
 <body>
@@ -1103,76 +1071,13 @@
         </div>
       </div>
       <div class="hero-visual">
-        <!-- Inline SVG product illustration: jar of black seeds -->
-        <svg class="hero-product-svg" viewBox="0 0 400 480" xmlns="http://www.w3.org/2000/svg" aria-label="খাঁটি কালোজিরার কাচের জার">
-          <defs>
-            <linearGradient id="jarGrad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#e8e4da"/>
-              <stop offset="100%" stop-color="#d4cfc2"/>
-            </linearGradient>
-            <linearGradient id="labelGrad" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#1e3b2f"/>
-              <stop offset="100%" stop-color="#2d5a45"/>
-            </linearGradient>
-            <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stop-color="#b8860b"/>
-              <stop offset="100%" stop-color="#d4a843"/>
-            </linearGradient>
-            <radialGradient id="seedGrad" cx="30%" cy="30%" r="70%">
-              <stop offset="0%" stop-color="#3a3a3a"/>
-              <stop offset="100%" stop-color="#111"/>
-            </radialGradient>
-          </defs>
-
-          <!-- Shadow -->
-          <ellipse cx="200" cy="445" rx="130" ry="18" fill="rgba(30,59,47,0.15)"/>
-
-          <!-- Jar body -->
-          <rect x="85" y="150" width="230" height="280" rx="24" fill="url(#jarGrad)" stroke="#c5bfb2" stroke-width="1.5"/>
-          <!-- Jar highlight -->
-          <rect x="95" y="160" width="30" height="260" rx="15" fill="rgba(255,255,255,0.35)"/>
-
-          <!-- Seeds visible inside jar bottom -->
-          <rect x="95" y="310" width="210" height="110" rx="12" fill="#151515"/>
-          <!-- Individual seed shapes -->
-          <g fill="url(#seedGrad)">
-            <ellipse cx="130" cy="360" rx="7" ry="4" transform="rotate(-20 130 360)"/>
-            <ellipse cx="160" cy="370" rx="7" ry="4" transform="rotate(15 160 370)"/>
-            <ellipse cx="190" cy="355" rx="7" ry="4" transform="rotate(-10 190 355)"/>
-            <ellipse cx="220" cy="375" rx="7" ry="4" transform="rotate(25 220 375)"/>
-            <ellipse cx="250" cy="360" rx="7" ry="4" transform="rotate(-15 250 360)"/>
-            <ellipse cx="280" cy="380" rx="7" ry="4" transform="rotate(10 280 380)"/>
-            <ellipse cx="145" cy="395" rx="7" ry="4" transform="rotate(30 145 395)"/>
-            <ellipse cx="175" cy="405" rx="7" ry="4" transform="rotate(-25 175 405)"/>
-            <ellipse cx="205" cy="390" rx="7" ry="4" transform="rotate(5 205 390)"/>
-            <ellipse cx="235" cy="410" rx="7" ry="4" transform="rotate(-30 235 410)"/>
-            <ellipse cx="265" cy="395" rx="7" ry="4" transform="rotate(20 265 395)"/>
-          </g>
-
-          <!-- Label -->
-          <rect x="115" y="210" width="170" height="100" rx="10" fill="url(#labelGrad)"/>
-          <rect x="125" y="220" width="150" height="1" fill="url(#goldGrad)" opacity="0.5"/>
-          <text x="200" y="248" text-anchor="middle" fill="#d4a843" font-family="'Noto Sans Bengali', sans-serif" font-size="11" font-weight="600" letter-spacing="1">নিসর্গ ফুডস</text>
-          <text x="200" y="275" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans Bengali', sans-serif" font-size="18" font-weight="700">কালোজিরা</text>
-          <text x="200" y="295" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="'Noto Sans Bengali', sans-serif" font-size="9">১০০% অর্গানিক • নেট ২৫০ গ্রাম</text>
-
-          <!-- Jar lid -->
-          <rect x="100" y="130" width="200" height="30" rx="10" fill="#2d5a45"/>
-          <rect x="100" y="130" width="200" height="8" rx="4" fill="#3d7058"/>
-
-          <!-- Gold seal -->
-          <circle cx="310" cy="175" r="28" fill="url(#goldGrad)"/>
-          <text x="310" y="172" text-anchor="middle" fill="#fff" font-family="'Noto Sans Bengali', sans-serif" font-size="8" font-weight="700">১০০%</text>
-          <text x="310" y="184" text-anchor="middle" fill="#fff" font-family="'Noto Sans Bengali', sans-serif" font-size="7">খাঁটি</text>
-
-          <!-- Scattered seeds outside -->
-          <g fill="#222">
-            <ellipse cx="60" cy="420" rx="8" ry="4.5" transform="rotate(-30 60 420)"/>
-            <ellipse cx="75" cy="440" rx="7" ry="4" transform="rotate(15 75 440)"/>
-            <ellipse cx="340" cy="430" rx="7" ry="4" transform="rotate(20 340 430)"/>
-            <ellipse cx="355" cy="415" rx="6" ry="3.5" transform="rotate(-10 355 415)"/>
-          </g>
-        </svg>
+        <img
+          src="https://static.vecteezy.com/system/resources/previews/080/428/168/non_2x/black-cumin-seeds-in-wooden-bowl-with-spoon-on-white-background-free-photo.jpeg"
+          alt="খাঁটি কালোজিরা কাঠের বাটিতে, সাথে চামচ"
+          class="hero-product-img"
+          loading="eager"
+        >
+        <div class="hero-img-badge"><span>✦</span> সিলড প্যাকেটে সংরক্ষিত</div>
       </div>
     </div>
   </section>
@@ -1219,7 +1124,7 @@
     </div>
   </section>
 
-  <!-- ========== PURITY ========== -->
+  <!-- ========== PURITY (Macro Background) ========== -->
   <section class="purity-section section-padding" id="purity">
     <div class="container">
       <div class="gold-divider"></div>
@@ -1448,6 +1353,21 @@
             <li><span class="perk-icon">🔒</span> নিরাপদ ও সিলড প্যাকেজিং</li>
             <li><span class="perk-icon">↩️</span> ৭ দিনের রিটার্ন গ্যারান্টি</li>
           </ul>
+
+          <!-- Product shot from Daraz -->
+          <div class="order-product-shot">
+            <img
+              src="https://img.drz.lazcdn.com/g/kf/Sf60914fbdd6a4258b264c620757846619.jpg_720x720q80.jpg_.webp"
+              alt="নিসর্গ ফুডস কালোজিরা ৫০০ গ্রাম প্যাকেট"
+              loading="lazy"
+            >
+            <div class="shot-text">
+              <strong>৫০০ গ্রাম সিলড প্যাকেট</strong>
+              পরীক্ষিত ও সিল করা প্যাকেটে পৌঁছে যাবে আপনার ঘরে।
+              <br>
+              <a href="https://www.daraz.com.bd/products/black-seed-black-cumin-kalo-jira-500gm-i325760832.html" target="_blank" rel="noopener">দারাজেও পাওয়া যায় →</a>
+            </div>
+          </div>
         </div>
 
         <form class="order-form" id="orderForm" novalidate>
@@ -1560,7 +1480,6 @@
       mobileNav.classList.toggle('active');
     });
 
-    // Close mobile nav when a link is clicked
     mobileNav.querySelectorAll('a').forEach(link => {
       link.addEventListener('click', () => {
         mobileNav.classList.remove('active');
@@ -1573,12 +1492,10 @@
         const item = button.parentElement;
         const isActive = item.classList.contains('active');
 
-        // Close all items
         document.querySelectorAll('.faq-item').forEach(i => {
           i.classList.remove('active');
         });
 
-        // Open clicked item if it wasn't active
         if (!isActive) {
           item.classList.add('active');
         }
@@ -1591,7 +1508,6 @@
         const packageValue = btn.getAttribute('data-package');
         const packageSelect = document.getElementById('package');
 
-        // Set the select value
         for (let option of packageSelect.options) {
           if (option.value === packageValue) {
             packageSelect.value = packageValue;
@@ -1599,10 +1515,8 @@
           }
         }
 
-        // Scroll to order form
         document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
 
-        // Highlight the select briefly
         packageSelect.style.borderColor = 'var(--gold)';
         packageSelect.style.boxShadow = '0 0 0 3px rgba(184, 134, 11, 0.25)';
         setTimeout(() => {
@@ -1621,19 +1535,16 @@
     orderForm.addEventListener('submit', (e) => {
       e.preventDefault();
 
-      // Reset errors
       orderForm.querySelectorAll('.form-group').forEach(g => g.classList.remove('has-error'));
 
       let isValid = true;
 
-      // Name validation
       const name = document.getElementById('name');
       if (!name.value.trim()) {
         name.closest('.form-group').classList.add('has-error');
         isValid = false;
       }
 
-      // Phone validation (11 digits, starts with 01)
       const phone = document.getElementById('phone');
       const phoneRegex = /^01[3-9]\d{8}$/;
       if (!phoneRegex.test(phone.value.trim())) {
@@ -1641,14 +1552,12 @@
         isValid = false;
       }
 
-      // Address validation
       const address = document.getElementById('address');
       if (!address.value.trim()) {
         address.closest('.form-group').classList.add('has-error');
         isValid = false;
       }
 
-      // Package validation
       const packageSelect = document.getElementById('package');
       if (!packageSelect.value) {
         packageSelect.closest('.form-group').classList.add('has-error');
@@ -1656,7 +1565,6 @@
       }
 
       if (!isValid) {
-        // Scroll to first error
         const firstError = orderForm.querySelector('.has-error');
         if (firstError) {
           firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -1664,12 +1572,10 @@
         return;
       }
 
-      // Build summary
       const quantity = document.getElementById('quantity').value;
       const packageText = packageSelect.value;
       const note = document.getElementById('note').value.trim();
 
-      // Extract price from package text
       const priceMatch = packageText.match(/৳(\d+)/);
       const unitPrice = priceMatch ? parseInt(priceMatch[1]) : 0;
       const totalPrice = unitPrice * parseInt(quantity);
@@ -1689,21 +1595,17 @@
 
       modalSummary.innerHTML = summaryHTML;
 
-      // Show modal
       successModal.classList.add('active');
       document.body.style.overflow = 'hidden';
 
-      // Reset form
       orderForm.reset();
     });
 
-    // Close modal
     closeModal.addEventListener('click', () => {
       successModal.classList.remove('active');
       document.body.style.overflow = '';
     });
 
-    // Close modal on overlay click
     successModal.addEventListener('click', (e) => {
       if (e.target === successModal) {
         successModal.classList.remove('active');
@@ -1711,7 +1613,6 @@
       }
     });
 
-    // Close modal on Escape key
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && successModal.classList.contains('active')) {
         successModal.classList.remove('active');
