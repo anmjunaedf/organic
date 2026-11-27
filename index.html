@@ -1,0 +1,1742 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>খাঁটি অর্গানিক কালোজিরা | নিসর্গ ফুডস</title>
+  <style>
+    /* ========== RESET & BASE ========== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --deep-green: #1e3b2f;
+      --forest-green: #2d5a45;
+      --light-green: #e8f0e9;
+      --cream: #faf7f0;
+      --warm-white: #fefcf8;
+      --gold: #b8860b;
+      --gold-light: #d4a843;
+      --gold-pale: #f5ecd7;
+      --text-dark: #1a1a1a;
+      --text-muted: #5a5a5a;
+      --border-light: #e0ddd5;
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+      --shadow-md: 0 4px 16px rgba(30, 59, 47, 0.1);
+      --shadow-lg: 0 12px 40px rgba(30, 59, 47, 0.12);
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 20px;
+      --font-bengali: 'Noto Sans Bengali', 'Hind Siliguri', 'SolaimanLipi', 'Segoe UI', sans-serif;
+      --font-english: 'Georgia', 'Times New Roman', serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-bengali);
+      background-color: var(--warm-white);
+      color: var(--text-dark);
+      line-height: 1.7;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img, svg {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section-padding {
+      padding: 80px 0;
+    }
+
+    .section-padding-sm {
+      padding: 60px 0;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--deep-green);
+      text-align: center;
+      margin-bottom: 12px;
+      letter-spacing: -0.02em;
+    }
+
+    .section-subtitle {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      text-align: center;
+      max-width: 620px;
+      margin: 0 auto 48px;
+      line-height: 1.6;
+    }
+
+    .gold-divider {
+      width: 60px;
+      height: 3px;
+      background: var(--gold);
+      margin: 0 auto 20px;
+      border-radius: 2px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 32px;
+      border-radius: 50px;
+      font-family: var(--font-bengali);
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      border: none;
+      text-align: center;
+      letter-spacing: 0.01em;
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: #fff;
+      box-shadow: 0 4px 14px rgba(184, 134, 11, 0.3);
+    }
+
+    .btn-primary:hover {
+      background: #a0740a;
+      box-shadow: 0 6px 20px rgba(184, 134, 11, 0.4);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--deep-green);
+      border: 2px solid var(--deep-green);
+    }
+
+    .btn-outline:hover {
+      background: var(--deep-green);
+      color: #fff;
+      transform: translateY(-2px);
+    }
+
+    .btn-block {
+      display: block;
+      width: 100%;
+    }
+
+    /* ========== HEADER ========== */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(254, 252, 248, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-light);
+      padding: 0 24px;
+    }
+
+    .header-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.25rem;
+      color: var(--deep-green);
+    }
+
+    .logo-mark {
+      width: 36px;
+      height: 36px;
+      background: var(--deep-green);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold-light);
+      font-size: 1.1rem;
+    }
+
+    .header-nav {
+      display: flex;
+      gap: 28px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text-dark);
+    }
+
+    .header-nav a:hover {
+      color: var(--gold);
+    }
+
+    .header-cta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .header-cta .btn {
+      padding: 10px 24px;
+      font-size: 0.9rem;
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: var(--deep-green);
+    }
+
+    /* ========== HERO ========== */
+    .hero {
+      background: linear-gradient(160deg, var(--cream) 0%, var(--warm-white) 40%, #f2efe5 100%);
+      padding: 60px 0 80px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--light-green);
+      color: var(--forest-green);
+      padding: 6px 18px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+      border: 1px solid rgba(45, 90, 69, 0.15);
+    }
+
+    .hero h1 {
+      font-size: 2.9rem;
+      line-height: 1.25;
+      font-weight: 700;
+      color: var(--deep-green);
+      margin-bottom: 20px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero h1 .highlight {
+      color: var(--gold);
+      position: relative;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+      max-width: 520px;
+      line-height: 1.75;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 36px;
+    }
+
+    .hero-trust {
+      display: flex;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .trust-icon {
+      font-size: 1.2rem;
+    }
+
+    /* Hero Visual */
+    .hero-visual {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    .hero-visual::before {
+      content: '';
+      position: absolute;
+      width: 420px;
+      height: 420px;
+      background: radial-gradient(circle, rgba(184, 134, 11, 0.08) 0%, transparent 70%);
+      border-radius: 50%;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    .hero-product-svg {
+      width: 100%;
+      max-width: 420px;
+      position: relative;
+      z-index: 1;
+      filter: drop-shadow(0 20px 40px rgba(30, 59, 47, 0.15));
+    }
+
+    /* ========== BENEFITS ========== */
+    .benefits-section {
+      background: var(--warm-white);
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .benefit-card {
+      background: #fff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 36px 28px;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .benefit-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s ease;
+    }
+
+    .benefit-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: transparent;
+    }
+
+    .benefit-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .benefit-icon {
+      width: 52px;
+      height: 52px;
+      background: var(--gold-pale);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin-bottom: 18px;
+    }
+
+    .benefit-card h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--deep-green);
+      margin-bottom: 10px;
+    }
+
+    .benefit-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    /* ========== PURITY ========== */
+    .purity-section {
+      background: var(--deep-green);
+      color: #fff;
+    }
+
+    .purity-section .section-title {
+      color: #fff;
+    }
+
+    .purity-section .section-subtitle {
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .purity-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 32px;
+    }
+
+    .purity-item {
+      display: flex;
+      gap: 18px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      transition: background 0.3s ease;
+    }
+
+    .purity-item:hover {
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .purity-number {
+      width: 42px;
+      height: 42px;
+      min-width: 42px;
+      background: var(--gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1rem;
+      color: #fff;
+    }
+
+    .purity-item h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--gold-light);
+    }
+
+    .purity-item p {
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.75);
+      line-height: 1.65;
+    }
+
+    /* ========== QUALITY ASSURANCE ========== */
+    .quality-section {
+      background: var(--cream);
+    }
+
+    .quality-badges {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    .quality-badge {
+      text-align: center;
+      padding: 32px 20px;
+      background: #fff;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-light);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .quality-badge:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .quality-badge .icon {
+      font-size: 2rem;
+      margin-bottom: 12px;
+    }
+
+    .quality-badge h4 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--deep-green);
+      margin-bottom: 4px;
+    }
+
+    .quality-badge p {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* ========== PRICING ========== */
+    .pricing-section {
+      background: var(--warm-white);
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .pricing-card {
+      background: #fff;
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 40px 32px;
+      text-align: center;
+      position: relative;
+      transition: all 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .pricing-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .pricing-card.featured {
+      border-color: var(--gold);
+      box-shadow: 0 8px 30px rgba(184, 134, 11, 0.15);
+    }
+
+    .pricing-badge {
+      position: absolute;
+      top: -13px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--gold);
+      color: #fff;
+      padding: 4px 20px;
+      border-radius: 50px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .pricing-card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--deep-green);
+      margin-bottom: 4px;
+    }
+
+    .pricing-card .weight {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .pricing-card .price {
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--deep-green);
+      margin-bottom: 4px;
+    }
+
+    .pricing-card .price small {
+      font-size: 1rem;
+      font-weight: 500;
+    }
+
+    .pricing-card .price-note {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-decoration: line-through;
+      margin-bottom: 20px;
+    }
+
+    .pricing-features {
+      list-style: none;
+      text-align: left;
+      margin-bottom: 28px;
+      flex-grow: 1;
+    }
+
+    .pricing-features li {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      padding: 6px 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pricing-features li::before {
+      content: '✓';
+      color: var(--forest-green);
+      font-weight: 700;
+    }
+
+    /* ========== REVIEWS ========== */
+    .reviews-section {
+      background: var(--light-green);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .review-card {
+      background: #fff;
+      border-radius: var(--radius-md);
+      padding: 32px 28px;
+      border: 1px solid rgba(45, 90, 69, 0.08);
+      transition: transform 0.3s ease;
+    }
+
+    .review-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .review-stars {
+      color: var(--gold);
+      font-size: 1rem;
+      letter-spacing: 2px;
+      margin-bottom: 14px;
+    }
+
+    .review-text {
+      font-size: 0.92rem;
+      color: var(--text-dark);
+      line-height: 1.7;
+      margin-bottom: 18px;
+      font-style: italic;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .review-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--gold-pale);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: var(--gold);
+      font-size: 0.9rem;
+    }
+
+    .review-author strong {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--deep-green);
+    }
+
+    .review-author span {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* ========== FAQ ========== */
+    .faq-section {
+      background: var(--warm-white);
+    }
+
+    .faq-list {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 22px 0;
+      font-family: var(--font-bengali);
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: var(--deep-green);
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      transition: color 0.2s;
+    }
+
+    .faq-question:hover {
+      color: var(--gold);
+    }
+
+    .faq-icon {
+      font-size: 1.3rem;
+      font-weight: 300;
+      transition: transform 0.3s ease;
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .faq-item.active .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, padding 0.35s ease;
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 300px;
+      padding-bottom: 22px;
+    }
+
+    .faq-answer p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.75;
+    }
+
+    /* ========== ORDER FORM ========== */
+    .order-section {
+      background: var(--cream);
+    }
+
+    .order-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 60px;
+      align-items: start;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .order-info h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--deep-green);
+      margin-bottom: 16px;
+      line-height: 1.3;
+    }
+
+    .order-info p {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 28px;
+      line-height: 1.7;
+    }
+
+    .order-perks {
+      list-style: none;
+    }
+
+    .order-perks li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 0;
+      font-size: 0.92rem;
+      color: var(--text-dark);
+    }
+
+    .order-perks .perk-icon {
+      width: 32px;
+      height: 32px;
+      background: var(--light-green);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      flex-shrink: 0;
+    }
+
+    .order-form {
+      background: #fff;
+      border-radius: var(--radius-lg);
+      padding: 40px 36px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border-light);
+    }
+
+    .form-group {
+      margin-bottom: 22px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--deep-green);
+      margin-bottom: 8px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 16px;
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      font-family: var(--font-bengali);
+      font-size: 0.95rem;
+      color: var(--text-dark);
+      background: var(--warm-white);
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(184, 134, 11, 0.12);
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .form-note {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 14px;
+      text-align: center;
+      line-height: 1.6;
+    }
+
+    .error-msg {
+      color: #c0392b;
+      font-size: 0.8rem;
+      margin-top: 5px;
+      display: none;
+    }
+
+    .form-group.has-error input,
+    .form-group.has-error select {
+      border-color: #c0392b;
+    }
+
+    .form-group.has-error .error-msg {
+      display: block;
+    }
+
+    /* Success Modal */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .modal-overlay.active {
+      display: flex;
+    }
+
+    .modal-box {
+      background: #fff;
+      border-radius: var(--radius-lg);
+      padding: 48px 40px;
+      max-width: 460px;
+      width: 100%;
+      text-align: center;
+      box-shadow: var(--shadow-lg);
+      animation: modalIn 0.3s ease;
+    }
+
+    @keyframes modalIn {
+      from { opacity: 0; transform: scale(0.95) translateY(10px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    .modal-icon {
+      width: 64px;
+      height: 64px;
+      background: var(--light-green);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      margin: 0 auto 20px;
+    }
+
+    .modal-box h3 {
+      font-size: 1.4rem;
+      color: var(--deep-green);
+      margin-bottom: 10px;
+    }
+
+    .modal-box p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+      margin-bottom: 24px;
+    }
+
+    .modal-summary {
+      background: var(--cream);
+      border-radius: var(--radius-sm);
+      padding: 16px 20px;
+      text-align: left;
+      font-size: 0.88rem;
+      color: var(--text-dark);
+      margin-bottom: 24px;
+      line-height: 1.8;
+    }
+
+    .modal-summary strong {
+      color: var(--deep-green);
+    }
+
+    /* ========== FOOTER ========== */
+    .footer {
+      background: var(--deep-green);
+      color: rgba(255, 255, 255, 0.7);
+      padding: 56px 0 28px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 40px;
+    }
+
+    .footer-brand .logo {
+      color: #fff;
+      margin-bottom: 14px;
+    }
+
+    .footer-brand p {
+      font-size: 0.88rem;
+      line-height: 1.7;
+      max-width: 360px;
+    }
+
+    .footer h4 {
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .footer ul {
+      list-style: none;
+    }
+
+    .footer ul li {
+      font-size: 0.88rem;
+      padding: 5px 0;
+    }
+
+    .footer ul li a:hover {
+      color: var(--gold-light);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 24px;
+      text-align: center;
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.5);
+    }
+
+    /* ========== RESPONSIVE ========== */
+    @media (max-width: 1024px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+      }
+      .hero p { margin-left: auto; margin-right: auto; }
+      .hero-actions { justify-content: center; }
+      .hero-trust { justify-content: center; }
+      .hero h1 { font-size: 2.4rem; }
+      .benefits-grid { grid-template-columns: repeat(2, 1fr); }
+      .quality-badges { grid-template-columns: repeat(2, 1fr); }
+      .pricing-grid { grid-template-columns: repeat(2, 1fr); }
+      .reviews-grid { grid-template-columns: repeat(2, 1fr); }
+      .order-wrapper { grid-template-columns: 1fr; gap: 40px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      .header-nav { display: none; }
+      .header-cta .btn-outline { display: none; }
+      .mobile-toggle { display: block; }
+      .hero h1 { font-size: 2rem; }
+      .hero p { font-size: 1rem; }
+      .section-title { font-size: 1.6rem; }
+      .benefits-grid { grid-template-columns: 1fr; }
+      .purity-grid { grid-template-columns: 1fr; }
+      .quality-badges { grid-template-columns: repeat(2, 1fr); }
+      .pricing-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+      .reviews-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+      .form-row { grid-template-columns: 1fr; }
+      .order-form { padding: 28px 24px; }
+      .section-padding { padding: 56px 0; }
+    }
+
+    @media (max-width: 480px) {
+      .container { padding: 0 16px; }
+      .hero { padding: 40px 0 56px; }
+      .hero h1 { font-size: 1.75rem; }
+      .quality-badges { grid-template-columns: 1fr; }
+      .hero-actions { flex-direction: column; align-items: stretch; }
+      .hero-actions .btn { width: 100%; }
+      .modal-box { padding: 36px 24px; }
+    }
+
+    /* Mobile nav menu */
+    .mobile-nav {
+      display: none;
+      background: var(--warm-white);
+      border-bottom: 1px solid var(--border-light);
+      padding: 16px 24px;
+    }
+
+    .mobile-nav.active {
+      display: block;
+    }
+
+    .mobile-nav a {
+      display: block;
+      padding: 10px 0;
+      font-size: 0.95rem;
+      font-weight: 500;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .mobile-nav a:last-child {
+      border-bottom: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">🌿</span>
+        নিসর্গ ফুডস
+      </a>
+      <nav class="header-nav">
+        <a href="#benefits">উপকারিতা</a>
+        <a href="#purity">খাঁটি চেনার উপায়</a>
+        <a href="#pricing">প্যাকেজ ও দাম</a>
+        <a href="#reviews">রিভিউ</a>
+        <a href="#faq">প্রশ্নোত্তর</a>
+      </nav>
+      <div class="header-cta">
+        <a href="#order" class="btn btn-primary">অর্ডার করুন</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="মেনু">☰</button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#benefits">উপকারিতা</a>
+      <a href="#purity">খাঁটি চেনার উপায়</a>
+      <a href="#pricing">প্যাকেজ ও দাম</a>
+      <a href="#reviews">রিভিউ</a>
+      <a href="#faq">প্রশ্নোত্তর</a>
+      <a href="#order" style="color: var(--gold); font-weight: 700;">অর্ডার করুন →</a>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge">✦ ১০০% অর্গানিক ও ভেজালমুক্ত</div>
+        <h1>প্রকৃতির <span class="highlight">কালো সোনা</span>,<br>আপনার পরিবারের সুস্থতার জন্য</h1>
+        <p>সরাসরি দেশি কৃষকের মাঠ থেকে সংগ্রহ করা খাঁটি কালোজিরা—কোনো রাসায়নিক, প্রিজারভেটিভ বা কৃত্রিম রং ছাড়া। প্রতিটি দানা বাছাই করা, পরীক্ষিত এবং সিল করা প্যাকেটে আপনার কাছে পৌঁছে দেওয়া হয়।</p>
+        <div class="hero-actions">
+          <a href="#order" class="btn btn-primary">এখনই অর্ডার করুন →</a>
+          <a href="#purity" class="btn btn-outline">খাঁটি চেনার উপায়</a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item"><span class="trust-icon">🚚</span> সারা দেশে ক্যাশ অন ডেলিভারি</div>
+          <div class="trust-item"><span class="trust-icon">✅</span> ১০০% খাঁটি গ্যারান্টি</div>
+          <div class="trust-item"><span class="trust-icon">🔬</span> ল্যাব পরীক্ষিত</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <!-- Inline SVG product illustration: jar of black seeds -->
+        <svg class="hero-product-svg" viewBox="0 0 400 480" xmlns="http://www.w3.org/2000/svg" aria-label="খাঁটি কালোজিরার কাচের জার">
+          <defs>
+            <linearGradient id="jarGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#e8e4da"/>
+              <stop offset="100%" stop-color="#d4cfc2"/>
+            </linearGradient>
+            <linearGradient id="labelGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#1e3b2f"/>
+              <stop offset="100%" stop-color="#2d5a45"/>
+            </linearGradient>
+            <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#b8860b"/>
+              <stop offset="100%" stop-color="#d4a843"/>
+            </linearGradient>
+            <radialGradient id="seedGrad" cx="30%" cy="30%" r="70%">
+              <stop offset="0%" stop-color="#3a3a3a"/>
+              <stop offset="100%" stop-color="#111"/>
+            </radialGradient>
+          </defs>
+
+          <!-- Shadow -->
+          <ellipse cx="200" cy="445" rx="130" ry="18" fill="rgba(30,59,47,0.15)"/>
+
+          <!-- Jar body -->
+          <rect x="85" y="150" width="230" height="280" rx="24" fill="url(#jarGrad)" stroke="#c5bfb2" stroke-width="1.5"/>
+          <!-- Jar highlight -->
+          <rect x="95" y="160" width="30" height="260" rx="15" fill="rgba(255,255,255,0.35)"/>
+
+          <!-- Seeds visible inside jar bottom -->
+          <rect x="95" y="310" width="210" height="110" rx="12" fill="#151515"/>
+          <!-- Individual seed shapes -->
+          <g fill="url(#seedGrad)">
+            <ellipse cx="130" cy="360" rx="7" ry="4" transform="rotate(-20 130 360)"/>
+            <ellipse cx="160" cy="370" rx="7" ry="4" transform="rotate(15 160 370)"/>
+            <ellipse cx="190" cy="355" rx="7" ry="4" transform="rotate(-10 190 355)"/>
+            <ellipse cx="220" cy="375" rx="7" ry="4" transform="rotate(25 220 375)"/>
+            <ellipse cx="250" cy="360" rx="7" ry="4" transform="rotate(-15 250 360)"/>
+            <ellipse cx="280" cy="380" rx="7" ry="4" transform="rotate(10 280 380)"/>
+            <ellipse cx="145" cy="395" rx="7" ry="4" transform="rotate(30 145 395)"/>
+            <ellipse cx="175" cy="405" rx="7" ry="4" transform="rotate(-25 175 405)"/>
+            <ellipse cx="205" cy="390" rx="7" ry="4" transform="rotate(5 205 390)"/>
+            <ellipse cx="235" cy="410" rx="7" ry="4" transform="rotate(-30 235 410)"/>
+            <ellipse cx="265" cy="395" rx="7" ry="4" transform="rotate(20 265 395)"/>
+          </g>
+
+          <!-- Label -->
+          <rect x="115" y="210" width="170" height="100" rx="10" fill="url(#labelGrad)"/>
+          <rect x="125" y="220" width="150" height="1" fill="url(#goldGrad)" opacity="0.5"/>
+          <text x="200" y="248" text-anchor="middle" fill="#d4a843" font-family="'Noto Sans Bengali', sans-serif" font-size="11" font-weight="600" letter-spacing="1">নিসর্গ ফুডস</text>
+          <text x="200" y="275" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans Bengali', sans-serif" font-size="18" font-weight="700">কালোজিরা</text>
+          <text x="200" y="295" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="'Noto Sans Bengali', sans-serif" font-size="9">১০০% অর্গানিক • নেট ২৫০ গ্রাম</text>
+
+          <!-- Jar lid -->
+          <rect x="100" y="130" width="200" height="30" rx="10" fill="#2d5a45"/>
+          <rect x="100" y="130" width="200" height="8" rx="4" fill="#3d7058"/>
+
+          <!-- Gold seal -->
+          <circle cx="310" cy="175" r="28" fill="url(#goldGrad)"/>
+          <text x="310" y="172" text-anchor="middle" fill="#fff" font-family="'Noto Sans Bengali', sans-serif" font-size="8" font-weight="700">১০০%</text>
+          <text x="310" y="184" text-anchor="middle" fill="#fff" font-family="'Noto Sans Bengali', sans-serif" font-size="7">খাঁটি</text>
+
+          <!-- Scattered seeds outside -->
+          <g fill="#222">
+            <ellipse cx="60" cy="420" rx="8" ry="4.5" transform="rotate(-30 60 420)"/>
+            <ellipse cx="75" cy="440" rx="7" ry="4" transform="rotate(15 75 440)"/>
+            <ellipse cx="340" cy="430" rx="7" ry="4" transform="rotate(20 340 430)"/>
+            <ellipse cx="355" cy="415" rx="6" ry="3.5" transform="rotate(-10 355 415)"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BENEFITS ========== -->
+  <section class="benefits-section section-padding" id="benefits">
+    <div class="container">
+      <div class="gold-divider"></div>
+      <h2 class="section-title">কেন প্রতিদিন কালোজিরা খাবেন?</h2>
+      <p class="section-subtitle">কালোজিরা শুধু একটি মসলা নয়—প্রাচীনকাল থেকে এটি সুস্থতার জন্য ব্যবহৃত হয়ে আসছে। আধুনিক গবেষণায় এর মূল সক্রিয় উপাদান <strong>থাইমোকুইনোন (TQ)</strong> এর多项 উপকারিতা পাওয়া গেছে।</p>
+
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <div class="benefit-icon">🛡️</div>
+          <h3>রোগ প্রতিরোধ ক্ষমতা</h3>
+          <p>থাইমোকুইনোন ও অ্যান্টিঅক্সিডেন্ট সমৃদ্ধ কালোজিরা শরীরের প্রাকৃতিক প্রতিরোধ ব্যবস্থাকে শক্তিশালী করতে সাহায্য করে।</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">🫁</div>
+          <h3>শ্বাসতন্ত্রের স্বাস্থ্য</h3>
+          <p>সর্দি, কাশি, হাঁপানি ও শ্বাসকষ্টে উপকারী। কালোজিরার প্রদাহবিরোধী গুণ শ্বাসনালীর স্বস্তায় সহায়ক।</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">🩸</div>
+          <h3>রক্তে শর্করা নিয়ন্ত্রণ</h3>
+          <p>ইনসুলিন সংবেদনশীলতা উন্নত করতে এবং রক্তে শর্করার মাত্রা স্থিতিশীল রাখতে সহায়ক ভূমিকা রাখে।</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">💚</div>
+          <h3>হজম ও পেটের স্বাস্থ্য</h3>
+          <p>প্রচুর ডায়েটারি ফাইবার থাকায় হজম প্রক্রিয়া উন্নত করে এবং কোষ্ঠকাঠিন্য কমাতে সাহায্য করে।</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">✨</div>
+          <h3>ত্বক ও চুলের যত্ন</h3>
+          <p>অ্যান্টিঅক্সিডেন্ট ও প্রদাহবিরোধী গুণ ত্বকের উজ্জ্বলতা বজায় রাখতে এবং চুল পড়া কমাতে সহায়ক।</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">❤️</div>
+          <h3>হার্টের স্বাস্থ্য</h3>
+          <p>রক্তচাপ নিয়ন্ত্রণে সহায়ক এবং হার্টের সামগ্রিক সুস্থতা রক্ষায় কালোজিরা ঐতিহ্যগতভাবে ব্যবহৃত হয়।</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PURITY ========== -->
+  <section class="purity-section section-padding" id="purity">
+    <div class="container">
+      <div class="gold-divider"></div>
+      <h2 class="section-title">খাঁটি কালোজিরা চেনার ৪টি সহজ উপায়</h2>
+      <p class="section-subtitle">বাজারে ভেজাল কালোজিরার ছড়াছড়ি। নিচের লক্ষণগুলো দেখে আপনি সহজেই আসল ও নকলের পার্থক্য বুঝতে পারবেন।</p>
+
+      <div class="purity-grid">
+        <div class="purity-item">
+          <div class="purity-number">১</div>
+          <div>
+            <h3>গন্ধ পরীক্ষা</h3>
+            <p>কয়েকটি দানা আঙুলে ঘষুন বা চামচ দিয়ে পিষে নিন। খাঁটি কালোজিরা তীব্র, ঝাঁঝালো ও হালকা পেঁয়াজ-গোলমরিচের মতো গন্ধ ছাড়বে। ভেজাল বা পুরোনো দানায় গন্ধ প্রায় থাকবে না।</p>
+          </div>
+        </div>
+        <div class="purity-item">
+          <div class="purity-number">২</div>
+          <div>
+            <h3>আকার ও রং</h3>
+            <p>খাঁটি কালোজিরার দানা ছোট (প্রায় ২–৩ মিমি), ম্যাট কালো, তিন-চার কোনাকার এবং গায়ে সূক্ষ্ম কোঁচকানো দাগ থাকে। পেঁয়াজের বীজ দেখতে একই রকম কিন্তু একটু বড় ও বেশি চকচকে।</p>
+          </div>
+        </div>
+        <div class="purity-item">
+          <div class="purity-number">৩</div>
+          <div>
+            <h3>স্বাদ ও ভেতরের রং</h3>
+            <p>দাঁতে কাটলে হালকা তেতো ও ঝাঁঝালো স্বাদ পাবেন। দানার ভেতরটা সাদাটে বা হালকা ক্রিম রঙের হবে। পিষলে কাগজে তেলের দাগ পড়বে।</p>
+          </div>
+        </div>
+        <div class="purity-item">
+          <div class="purity-number">৪</div>
+          <div>
+            <h3>পানিতে ভিজিয়ে পরীক্ষা</h3>
+            <p>এক চিমটি কালোজিরা পানিতে ভিজিয়ে ২ মিনিট অপেক্ষা করুন। তারপর হাত দিয়ে ঘষুন। খাঁটি কালোজিরা পানিতে ভেসে থাকবে, মাটি বা ধুলা তলায় জমবে।</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== QUALITY ASSURANCE ========== -->
+  <section class="quality-section section-padding-sm" id="quality">
+    <div class="container">
+      <div class="gold-divider"></div>
+      <h2 class="section-title">আমাদের কোয়ালিটি নিশ্চয়তা</h2>
+      <p class="section-subtitle">প্রতিটি প্যাকেটের পেছনে থাকে আমাদের অঙ্গীকার—আপনি যেন পান সেরা মানের খাঁটি কালোজিরা।</p>
+
+      <div class="quality-badges">
+        <div class="quality-badge">
+          <div class="icon">🌱</div>
+          <h4>অর্গানিক চাষ</h4>
+          <p>কোনো কীটনাশক বা রাসায়নিক সার ছাড়া চাষ</p>
+        </div>
+        <div class="quality-badge">
+          <div class="icon">🔬</div>
+          <h4>ল্যাব পরীক্ষিত</h4>
+          <p>প্রতিটি ব্যাচ বিশুদ্ধতার জন্য পরীক্ষা করা হয়</p>
+        </div>
+        <div class="quality-badge">
+          <div class="icon">📦</div>
+          <h4>সিলড প্যাকেজিং</h4>
+          <p>আর্দ্রতা ও বাতাস প্রতিরোধী সিল করা প্যাকেট</p>
+        </div>
+        <div class="quality-badge">
+          <div class="icon">🤝</div>
+          <h4>সরাসরি কৃষক</h4>
+          <p>মধ্যস্বত্বভোগী ছাড়া কৃষকের কাছ থেকে সংগ্রহ</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRICING ========== -->
+  <section class="pricing-section section-padding" id="pricing">
+    <div class="container">
+      <div class="gold-divider"></div>
+      <h2 class="section-title">প্যাকেজ ও মূল্য</h2>
+      <p class="section-subtitle">আপনার প্রয়োজন অনুযায়ী সাইজ বেছে নিন। সব প্যাকেজেই সারা দেশে ক্যাশ অন ডেলিভারি।</p>
+
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <h3>স্টার্টার প্যাক</h3>
+          <div class="weight">১০০ গ্রাম</div>
+          <div class="price">৳১৮০ <small>টাকা</small></div>
+          <div class="price-note">নিয়মিত মূল্য ৳২২০</div>
+          <ul class="pricing-features">
+            <li>খাঁটি অর্গানিক কালোজিরা</li>
+            <li>সিলড প্যাকেট</li>
+            <li>ক্যাশ অন ডেলিভারি</li>
+            <li>৭ দিনের রিটার্ন গ্যারান্টি</li>
+          </ul>
+          <button class="btn btn-outline btn-block select-package" data-package="১০০ গ্রাম – ৳১৮০">অর্ডার করুন</button>
+        </div>
+
+        <div class="pricing-card featured">
+          <div class="pricing-badge">সবচেয়ে জনপ্রিয়</div>
+          <h3>ফ্যামিলি প্যাক</h3>
+          <div class="weight">২৫০ গ্রাম</div>
+          <div class="price">৳৩৫০ <small>টাকা</small></div>
+          <div class="price-note">নিয়মিত মূল্য ৳৪৫০</div>
+          <ul class="pricing-features">
+            <li>খাঁটি অর্গানিক কালোজিরা</li>
+            <li>ফ্রি ডেলিভারি</li>
+            <li>সিলড প্যাকেট</li>
+            <li>৭ দিনের রিটার্ন গ্যারান্টি</li>
+            <li>ফ্রি স্যাম্পল প্যাক</li>
+          </ul>
+          <button class="btn btn-primary btn-block select-package" data-package="২৫০ গ্রাম – ৳৩৫০">অর্ডার করুন</button>
+        </div>
+
+        <div class="pricing-card">
+          <h3>ভ্যালু প্যাক</h3>
+          <div class="weight">৫০০ গ্রাম</div>
+          <div class="price">৳৬৫০ <small>টাকা</small></div>
+          <div class="price-note">নিয়মিত মূল্য ৳৮৫০</div>
+          <ul class="pricing-features">
+            <li>খাঁটি অর্গানিক কালোজিরা</li>
+            <li>ফ্রি ডেলিভারি</li>
+            <li>সিলড প্যাকেট</li>
+            <li>৭ দিনের রিটার্ন গ্যারান্টি</li>
+            <li>ফ্রি স্যাম্পল প্যাক</li>
+            <li>বেশি সাশ্রয়</li>
+          </ul>
+          <button class="btn btn-outline btn-block select-package" data-package="৫০০ গ্রাম – ৳৬৫০">অর্ডার করুন</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== REVIEWS ========== -->
+  <section class="reviews-section section-padding" id="reviews">
+    <div class="container">
+      <div class="gold-divider"></div>
+      <h2 class="section-title">গ্রাহকদের ভালোবাসা</h2>
+      <p class="section-subtitle">যারা ইতিমধ্যে আমাদের কালোজিরা ব্যবহার করেছেন, তাদের অভিজ্ঞতা পড়ুন।</p>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"অনেক জায়গা থেকে কালোজিরা কিনেছি, কিন্তু এত খাঁটি গন্ধ ও মানের আগে পাইনি। প্যাকেট সিল করা, দানা পরিষ্কার। পরিবারের সবাই খাচ্ছে।"</p>
+          <div class="review-author">
+            <div class="review-avatar">রা</div>
+            <div>
+              <strong>রাহেলা বেগম</strong>
+              <span>ঢাকা</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"আমার মা দীর্ঘদিন কাশিতে ভুগছিলেন। নিয়মিত কালোজিরা খাওয়ার পর অনেকটা আরাম পাচ্ছেন। ডেলিভারিও দ্রুত পেয়েছি।"</p>
+          <div class="review-author">
+            <div class="review-avatar">আ</div>
+            <div>
+              <strong>আরিফুল ইসলাম</strong>
+              <span>চট্টগ্রাম</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"ভেজাল চেনার উপায়গুলো দেখে বুঝলাম—যা আগে কিনতাম তা আসল ছিল না। এখন নিসর্গ ফুডস থেকেই নিয়মিত নিচ্ছি। ধন্যবাদ।"</p>
+          <div class="review-author">
+            <div class="review-avatar">না</div>
+            <div>
+              <strong>নাসরিন আক্তার</strong>
+              <span>সিলেট</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section class="faq-section section-padding" id="faq">
+    <div class="container">
+      <div class="gold-divider"></div>
+      <h2 class="section-title">সাধারণ প্রশ্নোত্তর</h2>
+      <p class="section-subtitle">আপনার মনের প্রশ্নের উত্তর এখানে খুঁজে নিন।</p>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">কালোজিরা কীভাবে খাবেন? <span class="faq-icon">+</span></button>
+          <div class="faq-answer">
+            <p>প্রতিদিন সকালে খালি পেটে ৪–৫টি কালোজিরা দানা চিবিয়ে খেতে পারেন, অথবা এক চা-চামচ মধুর সাথে মিশিয়ে খেতে পারেন। আপনি চাইলে গুঁড়া করেও খেতে পারেন। নিয়মিত সেবনে সর্বোচ্চ উপকার পাবেন।</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">এটি কি সত্যিই ১০০% খাঁটি? <span class="faq-icon">+</span></button>
+          <div class="faq-answer">
+            <p>হ্যাঁ। আমরা সরাসরি দেশি কৃষকের কাছ থেকে কালোজিরা সংগ্রহ করি এবং প্রতিটি ব্যাচ ল্যাব পরীক্ষার মাধ্যমে যাচাই করি। প্যাকেট সিল করা থাকে যাতে কোনো ভেজাল মেশানোর সুযোগ না থাকে। পণ্য হাতে পাওয়ার পর আমাদের নির্দেশনা অনুযায়ী ঘরোয়া পরীক্ষাও করতে পারেন।</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">ডেলিভারি চার্জ কত এবং কতদিন লাগে? <span class="faq-icon">+</span></button>
+          <div class="faq-answer">
+            <p>২৫০ গ্রাম ও ৫০০ গ্রাম প্যাকেজে ডেলিভারি সম্পূর্ণ ফ্রি। ১০০ গ্রাম প্যাকেজে ঢাকার ভেতরে ৳৬০ এবং ঢাকার বাইরে ৳১০০ ডেলিভারি চার্জ প্রযোজ্য। সাধারণত অর্ডার করার পর ২–৪ কার্যদিবসের মধ্যে পণ্য পৌঁছে যায়।</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">পণ্য পছন্দ না হলে ফেরত দেওয়া যাবে? <span class="faq-icon">+</span></button>
+          <div class="faq-answer">
+            <p>অবশ্যই। আমরা ৭ দিনের রিটার্ন গ্যারান্টি দিচ্ছি। পণ্য গ্রহণের ৭ দিনের মধ্যে যদি সিল খোলা না থাকে এবং পণ্যে কোনো সমস্যা থাকে, তবে আমাদের হটলাইনে যোগাযোগ করে সহজেই রিটার্ন বা এক্সচেঞ্জ করতে পারবেন।</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">ক্যাশ অন ডেলিভারি আছে কি? <span class="faq-icon">+</span></button>
+          <div class="faq-answer">
+            <p>হ্যাঁ, সারা বাংলাদেশে ক্যাশ অন ডেলিভারি সুবিধা রয়েছে। পণ্য হাতে পাওয়ার পর ডেলিভারি ম্যানকে টাকা পরিশোধ করবেন। এছাড়া বিকাশ ও নগদেও অ্যাডভান্স পেমেন্ট করতে পারেন।</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ORDER FORM ========== -->
+  <section class="order-section section-padding" id="order">
+    <div class="container">
+      <div class="order-wrapper">
+        <div class="order-info">
+          <h2>আজই অর্ডার করুন<br>খাঁটি কালোজিরা</h2>
+          <p>নিচের ফর্মটি পূরণ করে অর্ডার কনফার্ম করুন। আমাদের প্রতিনিধি শীঘ্রই আপনার সাথে যোগাযোগ করবেন।</p>
+          <ul class="order-perks">
+            <li><span class="perk-icon">✅</span> ১০০% খাঁটি ও অর্গানিক</li>
+            <li><span class="perk-icon">🚚</span> সারা দেশে ক্যাশ অন ডেলিভারি</li>
+            <li><span class="perk-icon">🔒</span> নিরাপদ ও সিলড প্যাকেজিং</li>
+            <li><span class="perk-icon">↩️</span> ৭ দিনের রিটার্ন গ্যারান্টি</li>
+          </ul>
+        </div>
+
+        <form class="order-form" id="orderForm" novalidate>
+          <div class="form-group">
+            <label for="name">আপনার নাম *</label>
+            <input type="text" id="name" name="name" placeholder="পূর্ণ নাম লিখুন" required>
+            <div class="error-msg">অনুগ্রহ করে আপনার নাম লিখুন।</div>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">মোবাইল নম্বর *</label>
+            <input type="tel" id="phone" name="phone" placeholder="০১XXXXXXXXX" maxlength="11" required>
+            <div class="error-msg">সঠিক ১১ ডিজিটের মোবাইল নম্বর লিখুন।</div>
+          </div>
+
+          <div class="form-group">
+            <label for="address">ঠিকানা *</label>
+            <textarea id="address" name="address" placeholder="বাসা/রোড, এলাকা, থানা, জেলা" required></textarea>
+            <div class="error-msg">অনুগ্রহ করে আপনার সম্পূর্ণ ঠিকানা লিখুন।</div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="package">প্যাকেজ নির্বাচন করুন *</label>
+              <select id="package" name="package" required>
+                <option value="">— নির্বাচন করুন —</option>
+                <option value="১০০ গ্রাম – ৳১৮০">১০০ গ্রাম – ৳১৮০</option>
+                <option value="২৫০ গ্রাম – ৳৩৫০">২৫০ গ্রাম – ৳৩৫০ (জনপ্রিয়)</option>
+                <option value="৫০০ গ্রাম – ৳৬৫০">৫০০ গ্রাম – ৳৬৫০ (সাশ্রয়ী)</option>
+              </select>
+              <div class="error-msg">অনুগ্রহ করে একটি প্যাকেজ নির্বাচন করুন।</div>
+            </div>
+            <div class="form-group">
+              <label for="quantity">পরিমাণ</label>
+              <select id="quantity" name="quantity">
+                <option value="1">১ প্যাকেট</option>
+                <option value="2">২ প্যাকেট</option>
+                <option value="3">৩ প্যাকেট</option>
+                <option value="5">৫ প্যাকেট</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="note">অতিরিক্ত নোট (ঐচ্ছিক)</label>
+            <textarea id="note" name="note" placeholder="ডেলিভারি সম্পর্কিত কোনো বিশেষ নির্দেশনা থাকলে লিখুন"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block" style="font-size: 1.05rem; padding: 16px;">অর্ডার কনফার্ম করুন →</button>
+          <p class="form-note">অর্ডার করার পর আমাদের প্রতিনিধি ফোন করে কনফার্ম করবেন। কোনো অগ্রিম পেমেন্ট প্রয়োজন নেই।</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SUCCESS MODAL ========== -->
+  <div class="modal-overlay" id="successModal">
+    <div class="modal-box">
+      <div class="modal-icon">✅</div>
+      <h3>অর্ডার সফল হয়েছে!</h3>
+      <p>ধন্যবাদ! আপনার অর্ডারটি আমরা পেয়েছি। আমাদের প্রতিনিধি শীঘ্রই আপনাকে ফোন করে অর্ডার কনফার্ম করবেন।</p>
+      <div class="modal-summary" id="modalSummary"></div>
+      <button class="btn btn-primary" id="closeModal" style="padding: 12px 40px;">ঠিক আছে</button>
+    </div>
+  </div>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-mark">🌿</span>
+            নিসর্গ ফুডস
+          </div>
+          <p>প্রকৃতির খাঁটি স্বাদ আপনার ঘরে পৌঁছে দিতে আমরা প্রতিশ্রুতিবদ্ধ। সরাসরি কৃষকের মাঠ থেকে সংগ্রহ করা অর্গানিক পণ্য—কোনো ভেজাল নেই, কোনো আপস নেই।</p>
+        </div>
+        <div>
+          <h4>দ্রুত লিঙ্ক</h4>
+          <ul>
+            <li><a href="#benefits">উপকারিতা</a></li>
+            <li><a href="#purity">খাঁটি চেনার উপায়</a></li>
+            <li><a href="#pricing">প্যাকেজ ও দাম</a></li>
+            <li><a href="#reviews">গ্রাহক রিভিউ</a></li>
+            <li><a href="#faq">সাধারণ প্রশ্ন</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>যোগাযোগ</h4>
+          <ul>
+            <li>📞 ০১৭XX-XXXXXX</li>
+            <li>✉️ hello@nisorgofoods.com</li>
+            <li>📍 ঢাকা, বাংলাদেশ</li>
+            <li>🕐 শনি–বৃহস্পতি, সকাল ৯টা – রাত ৮টা</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © ২০২৬ নিসর্গ ফুডস। সর্বস্বত্ব সংরক্ষিত। | এটি একটি ডেমো ল্যান্ডিং পেজ।
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ========== MOBILE NAV TOGGLE ==========
+    const mobileToggle = document.getElementById('mobileToggle');
+    const mobileNav = document.getElementById('mobileNav');
+
+    mobileToggle.addEventListener('click', () => {
+      mobileNav.classList.toggle('active');
+    });
+
+    // Close mobile nav when a link is clicked
+    mobileNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileNav.classList.remove('active');
+      });
+    });
+
+    // ========== FAQ ACCORDION ==========
+    document.querySelectorAll('.faq-question').forEach(button => {
+      button.addEventListener('click', () => {
+        const item = button.parentElement;
+        const isActive = item.classList.contains('active');
+
+        // Close all items
+        document.querySelectorAll('.faq-item').forEach(i => {
+          i.classList.remove('active');
+        });
+
+        // Open clicked item if it wasn't active
+        if (!isActive) {
+          item.classList.add('active');
+        }
+      });
+    });
+
+    // ========== PACKAGE SELECTION FROM PRICING CARDS ==========
+    document.querySelectorAll('.select-package').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const packageValue = btn.getAttribute('data-package');
+        const packageSelect = document.getElementById('package');
+
+        // Set the select value
+        for (let option of packageSelect.options) {
+          if (option.value === packageValue) {
+            packageSelect.value = packageValue;
+            break;
+          }
+        }
+
+        // Scroll to order form
+        document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+
+        // Highlight the select briefly
+        packageSelect.style.borderColor = 'var(--gold)';
+        packageSelect.style.boxShadow = '0 0 0 3px rgba(184, 134, 11, 0.25)';
+        setTimeout(() => {
+          packageSelect.style.borderColor = '';
+          packageSelect.style.boxShadow = '';
+        }, 1500);
+      });
+    });
+
+    // ========== ORDER FORM VALIDATION & SUBMISSION ==========
+    const orderForm = document.getElementById('orderForm');
+    const successModal = document.getElementById('successModal');
+    const modalSummary = document.getElementById('modalSummary');
+    const closeModal = document.getElementById('closeModal');
+
+    orderForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      // Reset errors
+      orderForm.querySelectorAll('.form-group').forEach(g => g.classList.remove('has-error'));
+
+      let isValid = true;
+
+      // Name validation
+      const name = document.getElementById('name');
+      if (!name.value.trim()) {
+        name.closest('.form-group').classList.add('has-error');
+        isValid = false;
+      }
+
+      // Phone validation (11 digits, starts with 01)
+      const phone = document.getElementById('phone');
+      const phoneRegex = /^01[3-9]\d{8}$/;
+      if (!phoneRegex.test(phone.value.trim())) {
+        phone.closest('.form-group').classList.add('has-error');
+        isValid = false;
+      }
+
+      // Address validation
+      const address = document.getElementById('address');
+      if (!address.value.trim()) {
+        address.closest('.form-group').classList.add('has-error');
+        isValid = false;
+      }
+
+      // Package validation
+      const packageSelect = document.getElementById('package');
+      if (!packageSelect.value) {
+        packageSelect.closest('.form-group').classList.add('has-error');
+        isValid = false;
+      }
+
+      if (!isValid) {
+        // Scroll to first error
+        const firstError = orderForm.querySelector('.has-error');
+        if (firstError) {
+          firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+        return;
+      }
+
+      // Build summary
+      const quantity = document.getElementById('quantity').value;
+      const packageText = packageSelect.value;
+      const note = document.getElementById('note').value.trim();
+
+      // Extract price from package text
+      const priceMatch = packageText.match(/৳(\d+)/);
+      const unitPrice = priceMatch ? parseInt(priceMatch[1]) : 0;
+      const totalPrice = unitPrice * parseInt(quantity);
+
+      let summaryHTML = `
+        <strong>নাম:</strong> ${name.value.trim()}<br>
+        <strong>মোবাইল:</strong> ${phone.value.trim()}<br>
+        <strong>ঠিকানা:</strong> ${address.value.trim()}<br>
+        <strong>প্যাকেজ:</strong> ${packageText}<br>
+        <strong>পরিমাণ:</strong> ${quantity} প্যাকেট<br>
+        <strong>মোট মূল্য:</strong> ৳${totalPrice}
+      `;
+
+      if (note) {
+        summaryHTML += `<br><strong>নোট:</strong> ${note}`;
+      }
+
+      modalSummary.innerHTML = summaryHTML;
+
+      // Show modal
+      successModal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+
+      // Reset form
+      orderForm.reset();
+    });
+
+    // Close modal
+    closeModal.addEventListener('click', () => {
+      successModal.classList.remove('active');
+      document.body.style.overflow = '';
+    });
+
+    // Close modal on overlay click
+    successModal.addEventListener('click', (e) => {
+      if (e.target === successModal) {
+        successModal.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+    });
+
+    // Close modal on Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && successModal.classList.contains('active')) {
+        successModal.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+    });
+
+    // ========== SMOOTH SCROLL FOR ALL ANCHOR LINKS ==========
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const href = this.getAttribute('href');
+        if (href === '#') return;
+        e.preventDefault();
+        const target = document.querySelector(href);
+        if (target) {
+          const headerOffset = 80;
+          const elementPosition = target.getBoundingClientRect().top;
+          const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+          window.scrollTo({
+            top: offsetPosition,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
